@@ -1,0 +1,37 @@
+﻿@page "/usuarios"
+@inject UsuarioService UsuarioService
+
+<h2 class="titulo">Cadastro de Usuário</h2>
+
+<div class="form-container">
+    <input type="text" @bind="novoUsuario.Nome" placeholder="Nome do usuário" />
+    <input type="email" @bind="novoUsuario.Email" placeholder="E-mail" />
+    <button @onclick="CadastrarUsuario">Cadastrar</button>
+</div>
+
+<div class="usuarios-lista">
+    @foreach (var user in usuarios)
+    {
+        <div class="usuario-card">
+            <h4>@user.Nome</h4>
+            <p>@user.Email</p>
+        </div>
+    }
+</div>
+
+@code {
+    private Usuario novoUsuario = new();
+    private List<Usuario> usuarios = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        usuarios = await UsuarioService.GetUsuarios();
+    }
+
+    private async Task CadastrarUsuario()
+    {
+        await UsuarioService.AddUsuario(novoUsuario);
+        novoUsuario = new();
+        usuarios = await UsuarioService.GetUsuarios();
+    }
+}

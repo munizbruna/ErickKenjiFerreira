@@ -1,0 +1,329 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemasaep.web\\pages\\produtopage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|solutionrelative:sistemasaep.web\\pages\\produtopage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemasaep.web\\pages\\usuariopage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|solutionrelative:sistemasaep.web\\pages\\usuariopage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemasaep.web\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|solutionrelative:sistemasaep.web\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemasaep.web\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|solutionrelative:sistemasaep.web\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemasaep.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|solutionrelative:sistemasaep.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemasaep.web\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|solutionrelative:sistemasaep.web\\services\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemasaep.web\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|solutionrelative:sistemasaep.web\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemasaep.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|solutionrelative:sistemasaep.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemasaep.web\\sistemasaep.web.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{E7DE80FB-5F0A-4D3E-8E74-DA1301F9FC1B}|SistemaSAEP.Web\\SistemaSAEP.Web.csproj|solutionrelative:sistemasaep.web\\sistemasaep.web.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemassaep.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|solutionrelative:sistemassaep.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemassaep.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|solutionrelative:sistemassaep.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemassaep.api\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|solutionrelative:sistemassaep.api\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemassaep.api\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|solutionrelative:sistemassaep.api\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemassaep.api\\controllers\\movimentacaoestoquescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|solutionrelative:sistemassaep.api\\controllers\\movimentacaoestoquescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Migrations\\20251022181449_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SistemasSAEP.Api\\Migrations\\20251022181449_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemassaep.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|solutionrelative:sistemassaep.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemassaep.api\\data\\sistemadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B9C5AAE-976D-4C82-B641-0C7E93513B76}|SistemasSAEP.Api\\SistemasSAEP.Api.csproj|solutionrelative:sistemassaep.api\\data\\sistemadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A273E8D-5EAC-4F5E-B82E-ACE0267A8BAE}|SistemaSAEP.Shared\\SistemaSAEP.Shared.csproj|c:\\users\\45963946875\\source\\repos\\erickkenjiferreira\\sistema\\sistemasaep\\sistemasaep.shared\\movimentacaoestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A273E8D-5EAC-4F5E-B82E-ACE0267A8BAE}|SistemaSAEP.Shared\\SistemaSAEP.Shared.csproj|solutionrelative:sistemasaep.shared\\movimentacaoestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoPage.razor",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\Pages\\ProdutoPage.razor",
+              "RelativeDocumentMoniker": "SistemaSAEP.Web\\Pages\\ProdutoPage.razor",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\Pages\\ProdutoPage.razor",
+              "RelativeToolTip": "SistemaSAEP.Web\\Pages\\ProdutoPage.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T20:17:23.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\App.razor",
+              "RelativeDocumentMoniker": "SistemaSAEP.Web\\App.razor",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\App.razor",
+              "RelativeToolTip": "SistemaSAEP.Web\\App.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T20:04:28.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioPage.razor",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\Pages\\UsuarioPage.razor",
+              "RelativeDocumentMoniker": "SistemaSAEP.Web\\Pages\\UsuarioPage.razor",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\Pages\\UsuarioPage.razor",
+              "RelativeToolTip": "SistemaSAEP.Web\\Pages\\UsuarioPage.razor",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAACUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T20:15:55.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\_Imports.razor",
+              "RelativeDocumentMoniker": "SistemaSAEP.Web\\_Imports.razor",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\_Imports.razor",
+              "RelativeToolTip": "SistemaSAEP.Web\\_Imports.razor",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T20:04:01.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "SistemaSAEP.Web\\Services\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "SistemaSAEP.Web\\Services\\UsuarioService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T20:03:41.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\Services\\ProdutoService.cs",
+              "RelativeDocumentMoniker": "SistemaSAEP.Web\\Services\\ProdutoService.cs",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\Services\\ProdutoService.cs",
+              "RelativeToolTip": "SistemaSAEP.Web\\Services\\ProdutoService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T20:02:54.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SistemaSAEP.Web\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SistemaSAEP.Web\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T20:01:44.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SistemaSAEP.Web",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\SistemaSAEP.Web.csproj",
+              "RelativeDocumentMoniker": "SistemaSAEP.Web\\SistemaSAEP.Web.csproj",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\SistemaSAEP.Web.csproj",
+              "RelativeToolTip": "SistemaSAEP.Web\\SistemaSAEP.Web.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-22T20:01:38.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaSAEP.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Web\\Program.cs",
+              "RelativeToolTip": "SistemaSAEP.Web\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T20:00:26.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "SistemasSAEP.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "SistemasSAEP.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAowEQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T18:26:08.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MovimentacaoEstoquesController.cs",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Controllers\\MovimentacaoEstoquesController.cs",
+              "RelativeDocumentMoniker": "SistemasSAEP.Api\\Controllers\\MovimentacaoEstoquesController.cs",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Controllers\\MovimentacaoEstoquesController.cs",
+              "RelativeToolTip": "SistemasSAEP.Api\\Controllers\\MovimentacaoEstoquesController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T18:20:47.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "SistemasSAEP.Api\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "SistemasSAEP.Api\\Controllers\\UsuariosController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T18:20:03.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "SistemasSAEP.Api\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "SistemasSAEP.Api\\Controllers\\ProdutosController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T18:19:19.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251022181449_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Migrations\\20251022181449_InitialCreate.cs",
+              "RelativeDocumentMoniker": "SistemasSAEP.Api\\Migrations\\20251022181449_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Migrations\\20251022181449_InitialCreate.cs",
+              "RelativeToolTip": "SistemasSAEP.Api\\Migrations\\20251022181449_InitialCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T18:14:49.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MovimentacaoEstoque.cs",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Shared\\MovimentacaoEstoque.cs",
+              "RelativeDocumentMoniker": "SistemaSAEP.Shared\\MovimentacaoEstoque.cs",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemaSAEP.Shared\\MovimentacaoEstoque.cs",
+              "RelativeToolTip": "SistemaSAEP.Shared\\MovimentacaoEstoque.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T18:05:46.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Program.cs",
+              "RelativeDocumentMoniker": "SistemasSAEP.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Program.cs",
+              "RelativeToolTip": "SistemasSAEP.Api\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAABhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:46:17.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "SistemasSAEP.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\appsettings.json",
+              "RelativeToolTip": "SistemasSAEP.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T17:46:23.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SistemaDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Data\\SistemaDbContext.cs",
+              "RelativeDocumentMoniker": "SistemasSAEP.Api\\Data\\SistemaDbContext.cs",
+              "ToolTip": "C:\\Users\\45963946875\\source\\repos\\ErickKenjiFerreira\\Sistema\\SistemaSAEP\\SistemasSAEP.Api\\Data\\SistemaDbContext.cs",
+              "RelativeToolTip": "SistemasSAEP.Api\\Data\\SistemaDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:46:06.717Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

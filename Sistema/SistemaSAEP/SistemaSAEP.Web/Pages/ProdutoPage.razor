@@ -1,0 +1,43 @@
+﻿@page "/produtos"
+@inject ProdutoService ProdutoService
+
+<h2 class="titulo">Cadastro de Usuário</h2>
+
+<div class="form-container">
+    <input type="text" @bind="novoProduto.Nome" placeholder="Nome do produto" />
+    <input type="tipo" @bind="novoProduto.Tipo" placeholder="Tipo do produto" />
+    <input type="descricao" @bind="novoProduto.Descricao" placeholder="Descrição do produto" />
+    <input type="quantidade" @bind="novoProduto.Quantidade" placeholder="Quantidade do produto" />
+    <input type="unidade" @bind="novoProduto.UnidadeDeMedida" placeholder="Unidade de medida do produto" />
+    <button @onclick="CadastrarProduto">Cadastrar</button>
+</div>
+
+<div class="usuarios-lista">
+    @foreach (var user in produtos)
+    {
+        <div class="usuario-card">
+            <h4>@user.Nome</h4>
+            <p>@user.Tipo</p>
+            <p>@user.Descricao</p>
+            <p>@user.Quantidade</p>
+            <p>@user.UnidadeDeMedida</p>
+        </div>
+    }
+</div>
+
+@code {
+    private Produto novoProduto = new();
+    private List<Produto> produtos = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        produtos = await ProdutoService.GetProdutos();
+    }
+
+    private async Task CadastrarProduto()
+    {
+        await ProdutoService.AddProduto(novoProduto);
+        novoProduto = new();
+        produtos = await ProdutoService.GetProdutos();
+    }
+}
